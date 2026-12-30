@@ -1,0 +1,34 @@
+{
+  "title": "Threshold Death and Complete Physical-Gauge Spectrum of the Degree-1 Planar Abelian-Higgs Vortex",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-28",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/abelian-higgs-degree1-shape-mode-death",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "https://orcid.org/0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "description": "<p>We give a computer-assisted proof classifying the complete physical (G = 0) linearized spectrum below threshold of the degree-1 planar Abelian-Higgs vortex across coupling lambda in [0.20, 3.00] and rigorously determining the death coupling lambda_* of its k = 0 radial shape mode at the continuum edge E_th = min(1, lambda). First, exact symbolic algebra (SymPy) and 60-digit mpmath verify the background-gauge-fixed 4x4 angular Hessian L_k, the exact k = 1 covariant translational zero mode L_1(psi_trans) = 0, the chiral O(r^2) Frobenius decoupling (log-free regular basis), negative-k unitary equivalence, G = 0 physical odd reduction, and the inductive step identity V_{k+1} - V_k. Second, a standalone zero-libm directed-rounding C99 interval certifier (MXCSR RC=+inf, outward-rounded decimal printing, zero FMA/hwsqrt/x87/libm, byte-identical -O0 == -O2 == UBSan+ASan under GCC 13.3.0 and 15.2.0, 7/7 single-target negative-control sabotage rejections) certifies on every slab of the 28-shard corridor [0.20, 3.00]: 4D Krawczyk vortex profiles with 0 < f, h < 1, zero negative modes at E = 0 and G = 0 odd positivity, strictly positive threshold slope dc_grow/dlambda >= 0.205 across [1.10, 3.00], the unique simple death coupling lambda_* in [1.511672222, 1.511675926] with dc_grow/dlambda(lambda_*) in [0.252888, 0.253055], bound-state transition from 1 ([0.20, 1.5110]) to 0 ([1.5125, 3.00]), and complete all-channel exclusion (k = +/-1 translational kernel, k = +/-2 empty below threshold, and pointwise Cholesky positivity V_k - E_th I_4 > 0 for all |k| >= 3). Third, a zero-sorry Lean 4.36.0 structural kernel (leanchecker exit 0, zero axioms) formally assembles the conditional cover, monotonicity, and unique crossing.</p>",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "abelian-higgs model",
+    "Nielsen-Olesen vortex",
+    "shape mode",
+    "threshold resonance",
+    "spectral theory",
+    "interval arithmetic",
+    "Lean 4",
+    "computer-assisted proof"
+  ],
+  "language": "eng"
+}

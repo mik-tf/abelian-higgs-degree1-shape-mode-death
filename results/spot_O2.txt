@@ -1,0 +1,64 @@
+=== Stage 1: 4D Krawczyk Profile Benchmarks across [0.2, 3.0] ===
+  [lam=0.2 R=24.0] rc=0 it=2 kr=0.9933 km=2.33e-08
+  c1_lam0.2                  = [0.35418306810676225, 0.35418309406661547] ([0x1.6aaef759430e6p-2, 0x1.6aaef9173fb2bp-2], rad=1.298e-08)
+  c2_lam0.2                  = [0.15544531133762612, 0.15544532356607891] ([0x1.3e5a1c8417d7ep-3, 0x1.3e5a1e2842739p-3], rad=6.114e-09)
+  [lam=0.5 R=18.0] rc=0 it=2 kr=0.9992 km=4.34e-10
+  c1_lam0.5                  = [0.47525313915994593, 0.47525314014175308] ([0x1.e6a8c2480d9fcp-2, 0x1.e6a8c258eba85p-2], rad=4.909e-10)
+  c2_lam0.5                  = [0.20314008007686282, 0.20314008053451719] ([0x1.a007e8037ede1p-3, 0x1.a007e81338701p-3], rad=2.288e-10)
+  [lam=1.0 R=20.0] rc=0 it=1 kr=0.3311 km=1.01e-08
+  c1_lam1.0                  = [0.60328785448850674, 0.60328785467481006] ([0x1.34e2254a344c2p-1, 0x1.34e2254bcdfb9p-1], rad=9.315e-11)
+  c2_lam1.0                  = [0.24999999996075047, 0.25000000003924545] ([0x1.fffffffea6c1fp-3, 0x1.00000000ac9a7p-2], rad=3.925e-11)
+  [lam=1.51167457968 R=14.0] rc=0 it=2 kr=0.9998 km=5.32e-12
+  c1_lam_crit                = [0.70041488884174973, 0.70041488914741235] ([0x1.669cc7c269e07p-1, 0x1.669cc7c50a093p-1], rad=1.528e-10)
+  c2_lam_crit                = [0.28324789873509609, 0.28324789887380969] ([0x1.220bbcb6e96dbp-2, 0x1.220bbcb94b7f5p-2], rad=6.936e-11)
+  [lam=3.0 R=13.8] rc=0 it=2 kr=0.9985 km=2.17e-10
+  c1_lam3.0                  = [0.90813047353048947, 0.90813047428977334] ([0x1.d0f67a38a0ff1p-1, 0x1.d0f67a3f26adep-1], rad=3.796e-10)
+  c2_lam3.0                  = [0.34843204579867137, 0.34843204623727664] ([0x1.64cb5ec655adp-2, 0x1.64cb5ecddeaeap-2], rad=2.193e-10)
+
+=== Stage 2: k=0 Even Shape-Mode Threshold, Death & Bound State ===
+  [lam=0.5 R=18.0] th_rc=0 nz=0 tot=1 E0_tot=0
+  cgrow_lam0.5               = [-0.58598141931233983, -0.5855603232575739] ([-0x1.2c05c1b00534p-1, -0x1.2bce900c73f3ap-1], rad=2.105e-04)
+  [lam=0.9 R=16.0] th_rc=0 nz=0 tot=1 E0_tot=0
+  cgrow_lam0.9               = [-0.81444851366538918, -0.81404917098992302] ([-0x1.a0ff6544eff3ap-1, -0x1.a0cb0d8d79aadp-1], rad=1.997e-04)
+  [lam=1.1 R=16.0] th_rc=0 nz=0 tot=1 E0_tot=0
+  cgrow_lam1.1               = [-0.19711290341531271, -0.19702083488501556] ([-0x1.93afee0e4e977p-3, -0x1.937fa8d3b1ae1p-3], rad=4.603e-05)
+  dcgrow_lam1.1              = [1.4176924740695124, 1.4273248195714259] ([0x1.6aede4dbe9f45p+0, 0x1.6d6528ccd4106p+0], rad=4.816e-03)
+  [lam=1.51167457968 R=14.0] th_rc=0 nz=0 tot=threshold(unresolved) E0_tot=0
+  [lam=1.9 R=14.0] th_rc=0 nz=0 tot=0 E0_tot=0
+  cgrow_lam1.9               = [0.089973680009372419, 0.089993450979922965] ([0x1.70883dd241a1ep-4, 0x1.709cf90d01d61p-4], rad=9.885e-06)
+  dcgrow_lam1.9              = [0.22334950182226145, 0.22496184696788979] ([0x1.c96b76af3c6d5p-3, 0x1.ccb8cbfc99478p-3], rad=8.062e-04)
+  [lam=2.0 R=14.0] th_rc=0 nz=0 tot=0 E0_tot=0
+  cgrow_lam2.0               = [0.11241828318544638, 0.1124456426532399] ([0x1.cc771d1c10374p-4, 0x1.cc93cd5c5fb72p-4], rad=1.368e-05)
+  dcgrow_lam2.0              = [0.22393451657765373, 0.22615262385203209] ([0x1.ca9e2e092c38cp-3, 0x1.cf291b5acae3dp-3], rad=1.109e-03)
+  [lam=3.0 R=13.8] th_rc=0 nz=0 tot=0 E0_tot=0
+  cgrow_lam3.0               = [0.35222678508717258, 0.35356394324577617] ([0x1.68ae236ae6049p-2, 0x1.6a0caa9524423p-2], rad=6.686e-04)
+  dcgrow_lam3.0              = [0.21308393124263597, 0.30400289238459361] ([0x1.b465591febffep-3, 0x1.374c88c2b9963p-2], rad=4.546e-02)
+  lambda_*                   = [1.5116722222222225, 1.5116759259259263] ([0x1.82fcf364b751bp+0, 0x1.82fd3188009b7p+0], rad=1.852e-06)
+  dcgrow_lambda_*            = [0.25288868337612269, 0.2530540450411476] ([0x1.02f54042840a6p-2, 0x1.0320997e49f94p-2], rad=8.268e-05)
+  [lam=1.0 shape mode omega^2] certified in [0.7740, 0.7810] (tot: 0 -> 1, E_th sand: 1/1)
+
+=== Stage 3: Angular Channels k=1 (Kernel + Threshold), k=2 (Threshold), k>=3 + G=0 Odd Cutoff ===
+  [lam=0.2 R=24.0] prof=0 | k=1(-0.040):0(tot=0) (+0.100):0(tot=1) (Eth):0(dir=1,lb=1) | k=2(Eth):0(lb=0) | cut(k>=3,G=0)=0
+  [lam=0.5 R=18.0] prof=0 | k=1(-0.040):0(tot=0) (+0.100):0(tot=1) (Eth):0(dir=1,lb=1) | k=2(Eth):0(lb=0) | cut(k>=3,G=0)=0
+  [lam=1.0 R=20.0] prof=0 | k=1(-0.040):0(tot=0) (+0.100):0(tot=1) (0.90):0(tot=1) | k=2(0.90):0(tot=0) | BPS_P3(1,2)=0,0 | cut(k>=3,G=0)=0
+  [lam=1.51167457968 R=14.0] prof=0 | k=1(-0.040):0(tot=0) (+0.100):0(tot=1) (Eth):0(dir=1,lb=1) | k=2(Eth):0(lb=0) | cut(k>=3,G=0)=0
+  [lam=2.0 R=14.0] prof=0 | k=1(-0.040):0(tot=0) (+0.100):0(tot=1) (Eth):0(dir=1,lb=1) | k=2(Eth):0(lb=0) | cut(k>=3,G=0)=0
+  [lam=3.0 R=13.8] prof=0 | k=1(-0.040):0(tot=0) (+0.100):0(tot=1) (Eth):0(dir=1,lb=1) | k=2(Eth):0(lb=0) | cut(k>=3,G=0)=0
+
+=== Negative-Control Single-Target Sabotage Suite (7/7) ===
+  [Sabotage 1: Stage 1 wrong inner BC c1+5e-4] CTRL=PASS SAB=REJECTED (OK)
+  [Sabotage 2: Stage 2 wrong lambda_* bracket [1.5105,1.5110]] CTRL=PASS SAB=REJECTED (OK)
+  [Sabotage 3: Stage 2 E=+0.85 claimed zero negative modes] CTRL=PASS SAB=REJECTED (OK)
+  [Sabotage 4: Stage 3 k=1 zero modes at E=+0.05] CTRL=PASS SAB=REJECTED (OK)
+  [Sabotage 5: Stage 3 analytic V_k-Eth>0 claimed at k=2] CTRL=PASS SAB=REJECTED (OK) (rc=-3)
+  [Sabotage 6: Stage 3 corrupted bar_h=2.0 tail bound] CTRL=PASS SAB=REJECTED (OK) (rc=-4)
+  [Sabotage 7: Stage 2 shifted omega^2 bracket [0.780,0.790]] CTRL=PASS SAB=REJECTED (OK)
+  Sabotage summary: 7/7 single-target negative controls rejected.
+  Mutation check (k0_apply_midpoint_dlam_rem dup Jc*Bd): pre-scaling ord-13 remainder disjoint in 8/8 coords (post-scaling midpoint disjoint in 0/8 coords)
+  BPS_MARGINS k=1 [0.9999,1.0] lam=[0x1.fff2e48e8a71dp-1, 0x1p+0]: m1_eff=[189.19030508213168, 189.19030508213172] ([0x1.7a616faaf0095p+7, 0x1.7a616faaf0096p+7]) c_perp_eff=[1.4869045403869411, 1.4881316028947294] ([0x1.7ca5c6a53c5efp+0, 0x1.7cf6315693b12p+0]) det_margin=[281.3067439363196, 281.54006386586878] ([0x1.194e86c546bd3p+8, 0x1.198a41a021a86p+8])
+  BPS_MARGINS k=2 [0.9999,1.0] lam=[0x1.fff2e48e8a71dp-1, 0x1p+0]: m1_eff=[564.85455750119558, 564.8545575011957] ([0x1.1a6d6223e417ep+9, 0x1.1a6d6223e417fp+9]) c_perp_eff=[2.985132423478555, 2.9937776529828706] ([0x1.7e18d1ba88e93p+1, 0x1.7f341b2b874dfp+1]) det_margin=[1679.5767225180102, 1691.0449364275833] ([0x1.a3e4e905906e2p+10, 0x1.a6c2e03d09b7ap+10])
+  BPS_MARGINS k=1 [1.0,1.0002] lam=[0x1p+0, 0x1.000d1b71758e3p+0]: m1_eff=[0.69708094172523371, 0.69708094172523383] ([0x1.64e7cb0ebfe0ap-1, 0x1.64e7cb0ebfe0bp-1]) c_perp_eff=[1.4779792190701774, 1.4798853736228697] ([0x1.7a5cd89a12f3cp+0, 0x1.7ad9c49189f9bp+0]) det_margin=[1.0302269214645261, 1.0315944648435751] ([0x1.07bcf397261e5p+0, 0x1.081693293cdefp+0])
+  BPS_MARGINS k=2 [1.0,1.0002] lam=[0x1p+0, 0x1.000d1b71758e3p+0]: m1_eff=[94.547097712011691, 94.547097712011706] ([0x1.7a303a61f33ap+6, 0x1.7a303a61f33a1p+6]) c_perp_eff=[2.9852925540605959, 2.9873282156754879] ([0x1.7e1e1100575e8p+1, 0x1.7e60c55e5f43cp+1]) det_margin=[282.00524243673663, 282.37444012873033] ([0x1.1a0157917e55dp+8, 0x1.1a5fdb4eeb34fp+8])
+  Regression checks (prod k0_apply_midpoint_dlam_rem +- & dup mutation, BPS mixed r!=1 & 4 signed margins, ah_bad): 3/3 PASS
+
+ALL CERTIFICATIONS PASSED

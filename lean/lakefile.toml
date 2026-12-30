@@ -1,0 +1,5 @@
+name = "abelian_higgs_death"
+defaultTargets = ["AbelianHiggsDeath"]
+
+[[lean_lib]]
+name = "AbelianHiggsDeath"

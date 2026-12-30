@@ -1,0 +1,8 @@
+import AbelianHiggsDeath
+
+#print axioms AbelianHiggsDeath.contiguous_cover_endpoints
+#print axioms AbelianHiggsDeath.contiguous_cover_point
+#print axioms AbelianHiggsDeath.strict_mono_from_deriv_lb
+#print axioms AbelianHiggsDeath.unique_crossing_in_bracket
+#print axioms AbelianHiggsDeath.angular_channel_zero_instability
+#print axioms AbelianHiggsDeath.shape_mode_death_master

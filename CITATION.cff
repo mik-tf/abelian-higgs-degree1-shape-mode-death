@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this paper or its verification artifacts, please cite it using these metadata."
+title: "Threshold Death and Complete Physical-Gauge Spectrum of the Degree-1 Planar Abelian-Higgs Vortex"
+type: article
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: Independent researcher
+date-released: "2026-12-30"
+version: "1.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/mik-tf/abelian-higgs-degree1-shape-mode-death"
+keywords:
+  - abelian-higgs model
+  - Nielsen-Olesen vortex
+  - shape mode
+  - threshold resonance
+  - spectral theory
+  - interval arithmetic
+  - Lean 4
+  - computer-assisted proof

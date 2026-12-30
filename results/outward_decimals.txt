@@ -1,0 +1,2 @@
+OUTWARD DECIMAL CONTAINMENT PASS: 150 decimal/hex entries verified (results=102, README.md=4, paper.md=44; 0 inward endpoints)
+OUTWARD DECIMAL SELF-TEST PASS: caught inward scientific mutation (1.511823389444445e+00), unparseable interval, duplicate-label across 3 certs, and TeX exponent normalization

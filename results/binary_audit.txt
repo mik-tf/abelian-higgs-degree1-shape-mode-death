@@ -1,0 +1,4 @@
+gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+results/cert_ah_death_O0: FMA=0 hwsqrt=0 x87=0 libm_elf=0 libm_ldd=0 bad_math_sym=0
+results/cert_ah_death_O2: FMA=0 hwsqrt=0 x87=0 libm_elf=0 libm_ldd=0 bad_math_sym=0
+results/cert_ah_death_san: FMA=0 hwsqrt=0 x87=0 libm_elf=0 libm_ldd=1 bad_math_sym=0

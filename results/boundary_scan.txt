@@ -1,0 +1,23 @@
+# Adversarial Boundary-Hypothesis Scan (MT-425)
+
+Paper: abelian-higgs-degree1-shape-mode-death
+Commit scope: R5 remediation on wp_ah_deg1_shape_death
+Status: PASS
+
+## Theorem and Lemma Hypothesis Boundaries Checked
+
+1. **Theorem 1.1 & Lemma 2.1 (Coupling Corridor Domain and Profile Monotonicity):**
+   - Boundary `lambda in [0.20, 3.00]`: directed rational endpoints `irat(1, 5)` and `irat(3, 1)` parsed via `ah_parse_rational_iv` with `ah_bad_get() == 0`.
+   - Boundary `r in (0, r_0]` (`r_0 = 0.20`, `R_d = 0.60`): `origin_check_mono` verifies `f/r > 0`, `f' > 0`, `f(r_0) < 1`, `h'/r < 0`, `h(r_0) > 0`; Sabotage 1 tests perturbed inner BC `c1 + 5e-4` and rejects.
+   - Boundary `r in [r_0, R_tail]`: `check_mono` checks full trajectory box `B_x` (`0 < f, h < 1`, `f' > 0`, `h' < 0`), intra-shard seam overlap `iv_overlap` verified across every adjacent slab within each shard (with global axisymmetric branch continuity across the 27 shard joins supplied by [Mur26]).
+   - Boundary `r in [R_tail, infinity)`: `tail_anchor_vortex` verifies `sqrt(lambda) * R_tail >= 10.0`, contraction `kappa < 0.5`, and `1 - delta > 0, c_h > 0, c_d > 0`.
+
+2. **Theorem 1.1(2) & Lemma 3.1 (Threshold Slope, Crossing Bracket, and BPS Closure):**
+   - Boundary `lambda = 1.0` (`E_th = min(1, lambda)` kink): `eval_k0_even_cert` mode `3` threshold sandwich verifies `N_dir = N_lb = 1` on every slab of `[0.20, 1.10]`; `check_bps_nbhd_k12` closes `[1-delta, 1.0]` and `[1.0, 1+delta]` for `k = 1, 2`.
+   - Boundary `sqrt(lambda - 1) * R_tail >= 2`: enforced explicitly on `[1.10, 3.00]` (`R_tail >= 13.8`, `sqrt(0.10) * 13.8 > 4.36 >= 2`).
+   - Boundary `lambda_*`: Sabotage 2 tests wrong bracket `[1.5105, 1.5110]` and rejects; Sabotage 3 tests `E = +0.85 > omega_0^2(1.0)` and rejects; Sabotage 7 tests wrong `omega_0^2(1.0)` bracket `[0.780, 0.790]` and rejects.
+
+3. **Theorem 1.1(3) & Lemmas 4.1, 4.2 (Angular Channels & Cutoff):**
+   - Boundary `k = 1`: `N_{<-0.04}(L_1) = 0`, `N_{<E_th}(L_1) <= 1` on every slab + exact `L_1(psi_trans) = 0` at `E = 0`; Sabotage 4 tests `E = +0.05` (`tot_neg = 0` claimed) and rejects.
+   - Boundary `k = 3` cutoff threshold: Sabotage 5 tests `check_k_cutoff_pos` at `k = 2 < 3` and rejects; Sabotage 6 tests corrupted `bar_h = 2.0 > 1` and rejects.
+   - Boundary `G = 0` odd sector: `V_{odd,phys} - E_th > 0` checked on every slab of `[0.20, 3.00]`.

@@ -1,0 +1,28 @@
+=== 1. SymPy Exact Operator & Translational Zero-Mode Check ===
+  [OK] L_1(psi_trans) = [0, 0, 0, 0] symbolically modulo background ODEs.
+  [OK] V_{k+1} - V_k verified: [2*k + 1, 2*k + 1, 2*k + 1, 2*k + 1] off-diag: [2*h(r), -2]
+  [OK] Chiral Frobenius O(r^2) cross-block U_ch[1,3][0,2] == 0 identically (log-free).
+  [OK] Negative-k unitary equivalence D V_{-k} D^{-1} = V_k verified.
+  [OK] L_0^{odd} gauge decoupling & G=0 reduction to -Delta_0 + V_{odd,phys} verified.
+  [OK] Exact BPS (lambda=1) D^*D factorization, nodeless P1^((k)), and (L_k(1)-1)psi_k=0 verified.
+
+=== 2. 60-Digit Background Vortex Profiles & Threshold Matching ===
+  lam=0.2           : c1=0.354183081086693496204503734146 c2=0.155445317451821367350050611225
+  lam=0.5           : c1=0.475253139650873965386679525389 c2=0.203140080305682465835424258157
+  lam=1.0           : c1=0.603287854581677858902955772968 c2=0.250000000000000000003912115174
+  lam=1.1           : c1=0.624122887288691532601237652361 c2=0.257293193258313129565302358887 | c_grow=-0.197066868977235512544112 dc/dlam=1.422507690532113440171
+  lam=1.51167457968 : c1=0.700414888994622845530234288993 c2=0.283247898804482567613124289787 | c_grow=7.89483891524659881338165e-11 dc/dlam=0.2529712422914314673205
+  lam=1.9           : c1=0.762509189399476450801506571548 c2=0.303539608119464120944629438718 | c_grow=0.0899835256646713282805119 dc/dlam=0.224155579550211401427
+  lam=2.0           : c1=0.777359529040633066797529073758 c2=0.30828665334353356038264764225 | c_grow=0.112431925764131499617351 dc/dlam=0.2250434431460502280672
+  lam=3.0           : c1=0.908130473910247347008353333527 c2=0.348432046018075838882306194044 | c_grow=0.352895373561944613343423 dc/dlam=0.2585000936417697468615
+
+=== 3. 60-Digit Critical Coupling lambda_* (Secant Root of c_grow = 0) ===
+  lambda_*(R=16..18) = 1.511674579367915557412373571622519752724
+  residual |c_grow(lambda_*)| at R=18 = 7.3363662e-11
+
+=== 4. Analytical Cutoff V_3(r) - E_th I_4 Pointwise Positivity Check ===
+  lam=0.2 : min_r pivot(r^2(V_3-Eth))=6.153142098 | min_r(V_odd_phys-Eth)=0.67471703
+  lam=1.0 : min_r pivot(r^2(V_3-Eth))=4.012104419 | min_r(V_odd_phys-Eth)=0.0039061979
+  lam=3.0 : min_r pivot(r^2(V_3-Eth))=5.352047004 | min_r(V_odd_phys-Eth)=0.0051020408
+
+60-DIGIT MPMATH CROSS-CHECK PASSED.

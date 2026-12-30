@@ -1,0 +1,6 @@
+'AbelianHiggsDeath.contiguous_cover_endpoints' does not depend on any axioms
+'AbelianHiggsDeath.contiguous_cover_point' does not depend on any axioms
+'AbelianHiggsDeath.strict_mono_from_deriv_lb' does not depend on any axioms
+'AbelianHiggsDeath.unique_crossing_in_bracket' does not depend on any axioms
+'AbelianHiggsDeath.angular_channel_zero_instability' does not depend on any axioms
+'AbelianHiggsDeath.shape_mode_death_master' does not depend on any axioms
