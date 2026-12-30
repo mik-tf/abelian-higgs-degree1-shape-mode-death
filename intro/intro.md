@@ -2,7 +2,7 @@
 title: "When a Vortex Shape Mode Melts into the Continuum: Physical-Gauge Spectrum of the Degree-1 Abelian-Higgs Vortex"
 author: "Michaël Perreault"
 description: "A plain-English companion to the computer-assisted proof classifying the complete physical (G = 0) linearized spectrum below threshold of the degree-1 planar Abelian-Higgs vortex and locating the unique coupling where its radial shape mode disappears into the continuum."
-date: "2026-12-30"
+date: "2026-12-28"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -28,7 +28,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Abelian-Higgs vortex, Nielsen-Olesen vortex, shape mode, threshold resonance, radial stability, computer-assisted proof.
 
-*Version 1.0, 2026-12-30. Companion introduction. This work is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-28. DOI: [10.5281/zenodo.25798687](https://doi.org/10.5281/zenodo.25798687). Companion introduction. This work is licensed under CC BY 4.0.*
 
 # What is a vortex shape mode? {#sec.intro}
 

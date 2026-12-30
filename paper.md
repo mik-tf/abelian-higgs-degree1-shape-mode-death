@@ -2,7 +2,7 @@
 title: "Threshold Death and Complete Physical-Gauge Spectrum of the Degree-1 Planar Abelian-Higgs Vortex"
 description: "A computer-assisted proof classifying the physical (G = 0) linearized spectrum below threshold of the degree-1 planar Abelian-Higgs vortex across lambda in [0.20, 3.00]. We prove strict monotonicity of the threshold amplitude c_grow(lambda) on [1.10, 3.00], enclose the death coupling lambda_* in [1.511672222, 1.511675926], and exclude competing modes for all k != 0."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-28"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -33,7 +33,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 35P15, 35Q56 (primary); 35B30, 81T13, 65G20 (secondary).
 
-*Version 1.0, 2026-12-30. Research paper. This work is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-28. DOI: [10.5281/zenodo.25798687](https://doi.org/10.5281/zenodo.25798687). Research paper. This work is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 # Introduction {#sec.intro}
 
@@ -332,7 +332,7 @@ Three scope boundaries apply to these results. First, the continuous interval co
 
 # Code and data {#sec.code}
 
-The code and data are archived at https://github.com/mik-tf/abelian-higgs-degree1-shape-mode-death; the archived DOI is added in version 1.0.1. The code, Lean 4.36.0 development, certified logs, and figure scripts are in `code/`, `lean/`, `results/`, and `figures/`. The standalone C99 certifier (`code/cert_ah_death.c`, `code/ah_interval.h`) compiles cleanly with zero external math functions, zero FMA, zero hardware square-root, and zero x87 instructions under `-std=c99 -Wall -Wextra -Werror -ffp-contract=off -frounding-math -fno-fast-math -mno-fma -mno-80387 -fno-builtin -fno-math-errno`, producing byte-identical `-O0`, `-O2`, and `-O1 -fsanitize=undefined,address` output. Run `bash verify.sh --fast` for the spot, parity, sabotage, outward-decimal, mpmath, and live Lean checks, or `bash verify.sh` to include the full 28-shard $[0.20, 3.00]$ corridor sweep.
+The code and data are archived at https://github.com/mik-tf/abelian-higgs-degree1-shape-mode-death (DOI: 10.5281/zenodo.25798687). The code, Lean 4.36.0 development, certified logs, and figure scripts are in `code/`, `lean/`, `results/`, and `figures/`. The standalone C99 certifier (`code/cert_ah_death.c`, `code/ah_interval.h`) compiles cleanly with zero external math functions, zero FMA, zero hardware square-root, and zero x87 instructions under `-std=c99 -Wall -Wextra -Werror -ffp-contract=off -frounding-math -fno-fast-math -mno-fma -mno-80387 -fno-builtin -fno-math-errno`, producing byte-identical `-O0`, `-O2`, and `-O1 -fsanitize=undefined,address` output. Run `bash verify.sh --fast` for the spot, parity, sabotage, outward-decimal, mpmath, and live Lean checks, or `bash verify.sh` to include the full 28-shard $[0.20, 3.00]$ corridor sweep.
 
 # Acknowledgements {#sec.ack .unnumbered}
 

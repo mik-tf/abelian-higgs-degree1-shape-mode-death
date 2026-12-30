@@ -2,7 +2,9 @@
 
 Michaël Perreault (ORCID 0009-0003-0017-7658), Independent researcher
 
-Version 1.0, 2026-12-30.
+Version 1.0.1, 2026-12-28.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25798687.svg)](https://doi.org/10.5281/zenodo.25798687)
 
 A computer-assisted proof classifying the complete physical (`G = 0`) linearized spectrum below threshold of the degree-1 planar Abelian-Higgs vortex across coupling `lambda in [0.20, 3.00]` and certifying the unique death coupling `lambda_*` at which the normalized threshold growing-mode amplitude `c_grow(lambda)` crosses zero transversely at `E_th = min(1, lambda)`.
 
